@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10b981" />
+    <meta name="description" content="SkillBase — Practice-first lessons for curious builders. Learn 59+ programming languages, modern frameworks, and data systems by doing." />
+    
+    <!-- Primary SEO & Canonical -->
+    <link rel="canonical" href="https://skillbase.dev/" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://skillbase.dev/" />
+    <meta property="og:title" content="SkillBase | Next-Gen Interactive Learning Platform" />
+    <meta property="og:description" content="Practice-first coding lessons for curious builders. Master 59+ programming languages with live code sandboxes, atomic concept maps, and quizzes." />
+    <meta property="og:image" content="/skillbase-logo-dark.png" />
+    <meta property="og:site_name" content="SkillBase" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SkillBase | Next-Gen Interactive Learning Platform" />
+    <meta name="twitter:description" content="Master 59+ programming languages with hands-on practice and live in-browser execution sandboxes." />
+    <meta name="twitter:image" content="/skillbase-logo-dark.png" />
+
+    <!-- Web App Manifest & Favicons -->
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/skillbase-icon.png" />
+    <link rel="apple-touch-icon" href="/skillbase-icon.png" />
+
+    <!-- High-Speed CDN Font Preconnects -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <title>SkillBase | Next-Gen Interactive Learning Platform</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Intelligent Service Worker Registration for Instant Offline / Browser Cache -->
+    <script>
+      if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((reg) => console.log('SkillBase Cache SW active [scope]:', reg.scope))
+            .catch((err) => console.warn('SkillBase SW registration note:', err));
+        });
+      }
+    </script>
+  </body>
+</html>

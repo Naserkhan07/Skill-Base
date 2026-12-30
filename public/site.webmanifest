@@ -1,0 +1,27 @@
+{
+  "name": "SkillBase - Next-Gen Interactive Learning Platform",
+  "short_name": "SkillBase",
+  "description": "Master 59+ programming languages and frameworks with hands-on practice, atomic concepts, and interactive code terminals.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1e",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/skillbase-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/skillbase-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

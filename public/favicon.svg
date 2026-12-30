@@ -1,0 +1,39 @@
+<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="favBadgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#1e183a" />
+      <stop offset="100%" stopColor="#0a0817" />
+    </linearGradient>
+    <linearGradient id="favBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#34d399" />
+      <stop offset="50%" stopColor="#06b6d4" />
+      <stop offset="100%" stopColor="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="favPrimaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#34d399" />
+      <stop offset="100%" stopColor="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="favBaseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#38bdf8" />
+      <stop offset="100%" stopColor="#8b5cf6" />
+    </linearGradient>
+  </defs>
+
+  {/* Squircle Tile */}
+  <rect x="3" y="3" width="42" height="42" rx="12" fill="url(#favBadgeGrad)" stroke="url(#favBorderGrad)" stroke-width="1.5" />
+
+  {/* Foundation Spine */}
+  <rect x="11" y="12" width="4" height="24" rx="2" fill="url(#favPrimaryGrad)" />
+
+  {/* Upper S/B Loop */}
+  <path d="M13 12H24C27.31 12 30 14.24 30 17C30 19.76 27.31 22 24 22H15" stroke="url(#favPrimaryGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+  {/* Lower Base Loop */}
+  <path d="M13 22H25.5C29.09 22 32 24.69 32 28C32 31.31 29.09 34 25.5 34H13" stroke="url(#favBaseGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+  {/* Coding Bracket Accent */}
+  <path d="M23 16L18 24L23 30" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  {/* Core Quantum Dot */}
+  <circle cx="27" cy="28" r="1.8" fill="#38bdf8" />
+</svg>
