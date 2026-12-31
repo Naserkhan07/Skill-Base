@@ -6,15 +6,6 @@
 
 **Master 60+ programming languages, frameworks, data systems, and engineering tracks — right in your browser.**
 
-<p>
-  <a href="https://skillbase.dev/">
-    <img src="https://img.shields.io/badge/Live_Demo-skillbase.dev-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-  </a>
-  <a href="https://vercel.com/new/clone?repository-url=https://github.com/Naserkhan07/Skill-Base">
-    <img src="https://img.shields.io/badge/Deploy_to_Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Deploy to Vercel" />
-  </a>
-</p>
-
 [![React](https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-7.3-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
@@ -25,18 +16,15 @@
 
 ---
 
-## Live Demo
+## Live Video Tour
 
 <div align="center">
 
-<img src="./docs/skillbase-demo.gif" alt="SkillBase Live Interactive Walkthrough" width="100%" />
+<img src="./docs/skillbase-demo.gif" alt="SkillBase Live Video Tour" width="100%" />
 
-*Live walkthrough: 3D Glass Hero → 60+ Course Catalog → Interactive Code Playground → Guided Pathways → Python Lesson → Arena Leaderboard*
+*3D Glass Hero → 60+ Course Catalog → Interactive Code Playground → Guided Pathways → Python Lesson → Arena Leaderboard*
 
 </div>
-
-- **Production Site:** [skillbase.dev](https://skillbase.dev/)
-- **One-Click Deploy:** [Deploy your own instance on Vercel](https://vercel.com/new/clone?repository-url=https://github.com/Naserkhan07/Skill-Base)
 
 ---
 
@@ -94,7 +82,7 @@ Structured topic curricula under [`src/data/courses/`](src/data/courses):
 
 ### 4. Visual Craft & Performance
 - **3D Glass Hero & Custom Cursor**: Interactive WebGL/Three.js hero backdrop ([`GlassHeroBackground.tsx`](src/components/GlassHeroBackground.tsx)), ASCII cursor trail ([`AsciiCursor.tsx`](src/components/AsciiCursor.tsx)), and smooth scrolling via **Lenis**.
-- **Offline-Ready PWA**: Service worker caching ([`public/sw.js`](public/sw.js)), web manifest ([`public/site.webmanifest`](public/site.webmanifest)), and production headers/rewrites in [`vercel.json`](vercel.json).
+- **Offline-Ready PWA**: Service worker caching ([`public/sw.js`](public/sw.js)) and web manifest ([`public/site.webmanifest`](public/site.webmanifest)).
 
 ---
 
@@ -132,7 +120,6 @@ Skill-Base/
 │   └── main.tsx                # Application entry point
 ├── index.html                  # SEO meta tags, fonts & SW registration
 ├── package.json                # Scripts & dependencies
-├── vercel.json                 # SPA rewrites & security/cache headers
 └── vite.config.ts              # Vite + Tailwind + React configuration
 ```
 
@@ -169,14 +156,6 @@ npm run build
 # Preview the production build locally
 npm run preview
 ```
-
----
-
-## Deployment
-
-This repository includes a preconfigured [`vercel.json`](vercel.json) with SPA fallback rewrites, security headers (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`), and immutable asset caching. Push to GitHub and import the repository in **Vercel** for zero-config deployment.
-
----
 
 <div align="center">
 
