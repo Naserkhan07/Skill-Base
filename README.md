@@ -27,6 +27,14 @@
 
 ## Live Demo
 
+<div align="center">
+
+<img src="./docs/skillbase-demo.gif" alt="SkillBase Live Interactive Walkthrough" width="100%" />
+
+*Live walkthrough: 3D Glass Hero → 60+ Course Catalog → Interactive Code Playground → Guided Pathways → Python Lesson → Arena Leaderboard*
+
+</div>
+
 - **Production Site:** [skillbase.dev](https://skillbase.dev/)
 - **One-Click Deploy:** [Deploy your own instance on Vercel](https://vercel.com/new/clone?repository-url=https://github.com/Naserkhan07/Skill-Base)
 
