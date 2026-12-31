@@ -6,20 +6,53 @@
 
 **Master 60+ programming languages, frameworks, data systems, and engineering tracks — right in your browser.**
 
+<p>
+  <a href="https://skillbase.dev/">
+    <img src="https://img.shields.io/badge/Live_Demo-skillbase.dev-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
+  <a href="https://vercel.com/new/clone?repository-url=https://github.com/Naserkhan07/Skill-Base">
+    <img src="https://img.shields.io/badge/Deploy_to_Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Deploy to Vercel" />
+  </a>
+</p>
+
 [![React](https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-7.3-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.1-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Three.js](https://img.shields.io/badge/Three.js-0.186-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
-[![Deploy with Vercel](https://img.shields.io/badge/Vercel-Ready-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
 
 </div>
+
+---
+
+## Live Demo
+
+- **Production Site:** [skillbase.dev](https://skillbase.dev/)
+- **One-Click Deploy:** [Deploy your own instance on Vercel](https://vercel.com/new/clone?repository-url=https://github.com/Naserkhan07/Skill-Base)
 
 ---
 
 ## Overview
 
 **SkillBase** is a modern, practice-first coding and computer science learning platform built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS v4**. Instead of passive reading, every topic pairs concise explanations with live in-browser code execution, friendly diagnostic feedback, interactive quizzes, and hands-on mini-projects.
+
+---
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U["Learner"] --> R["App Router (src/App.tsx)"]
+    R --> P["InteractiveCodePlayground"]
+    R --> Q["TopicQuiz & TopicProject"]
+    R --> A["Profile & Arena Leaderboard"]
+    P --> E["Execution Engine (executionEngine.ts)"]
+    E --> DOM["HTML / CSS / XML Sandbox"]
+    E --> JS["JS / TS / Python / Bash Runner"]
+    E --> SQL["In-Browser SQL Tables"]
+    E --> CMP["C / C++ / Java / Go / Rust Diagnostics"]
+    E --> T["TeacherExplainer Feedback"]
+```
 
 ---
 
